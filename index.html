@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prashant Meshram - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">My Portfolio</div>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Hi, I'm Prashant Meshram</h1>
+                <p>Backend Developer | AI Enthusiast</p>
+                <a href="#about" class="btn">Learn More</a>
+            </div>
+            <div class="hero-image">
+                <img src="PM_PHOTO.jpg" alt="Prashant Meshram">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <div class="container">
+            <h1>About Me</h1>
+            <p>MCA graduate with hands-on experience in Python backend development and real-time AI systems. Built a production ready voice AI chatbot using Flask, Vocode, and APIs (OpenAI, Deepgram, ElevenLabs), achieving 95% STT accuracy and  <1.5s latency. Strong in REST APIs, MySQL optimization, and scalable architecture. Seeking backend developer roles to  deliver high-performance solutions.</p>
+            <img src="PM_PHOTO.jpg" alt="Profile Picture" class="profile-img">
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Python</div>
+                <div class="skill">Numpy</div>
+                <div class="skill">Pandas</div>
+                <div class="skill">Flask</div>
+                <div class="skill">MySQL</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <h3>AI Chatbot</h3>
+                    <p>Real-Time Voice AI Chatbot   • Engineered full voice pipeline: Speech → Text → LLM → Speech  • Implemented Deepgram for real-time transcription (95% accuracy)  • Used ElevenLabs for natural voice synthesis and OpenAI for context-aware responses  • Built scalable async backend with Flask and Vocode Core  • Deployed on Render.com; handled 100+ concurrent test calls  Tech Stack: Python, Flask, Vocode, OpenAI, Deepgram, ElevenLabs, Render</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:meshrampdum2@gmail.com">meshrampdum2@gmail.com</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/prashant-meshram-2a713022a/" target="_blank">LinkedIn Profile</a></p>
+            </div>
+            <form id="contact-form">
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Message" required></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Prashant Meshram. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
